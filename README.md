@@ -177,7 +177,9 @@ jfrconv --total --nativemem --leak /tmp/leak.jfr /tmp/leak.html
 `createAndMaybeLeakChannel` dominates `leak.html` but has a much smaller share
 in `all-malloc.html`.
 
-<img src="leak.html.png" alt="Flamegraph of native memory leaks" width="800>
+### `leak.html`
+![leak.html.png](leak.html.png)
+
 ---
 
 ## Fix
